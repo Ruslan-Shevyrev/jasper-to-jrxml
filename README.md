@@ -1,16 +1,26 @@
-# Jasper-to-jrxml
+# Jasper to JRXML
 
-Настольная утилита для преобразования скомпилированных отчётов JasperReports (`.jasper`) в редактируемые шаблоны (`.jrxml`). Использует JasperReports 6.18.1.
+[Читать на русском](README.ru.md)
 
-## Сборка и запуск
+A desktop utility that converts compiled JasperReports files (`.jasper`) into editable report templates (`.jrxml`). It uses JasperReports 6.18.1.
 
-Для сборки нужны JDK 8 или новее и Maven. Для запуска нужна Java с поддержкой графического интерфейса.
+## Build and run
+
+To build the project, install JDK 8 or later and Maven. Run the application in a desktop session.
 
 ```sh
 mvn clean package
 java -jar target/jasper-to-jrxml-1.0-SNAPSHOT-app.jar
 ```
 
-В окне выберите файл `.jasper` и папку назначения, затем нажмите **Convert JASPER to JRXML**. Например, из `invoice.jasper` получится `invoice.jrxml`. Если файл уже существует, утилита попросит подтвердить замену.
+## Convert a report
 
-Открывайте только доверенные файлы `.jasper`. JasperReports загружает их через десериализацию Java.
+1. Click **Choose JASPER file** and select a compiled report.
+2. Click **Choose output folder** and select a destination.
+3. Click **Convert JASPER to JRXML**. The utility converts `invoice.jasper` to `invoice.jrxml` and asks for confirmation if the output file already exists.
+
+Open only trusted `.jasper` files. JasperReports loads them using Java deserialization.
+
+## License
+
+[GNU General Public License v3.0](LICENSE)
