@@ -24,3 +24,9 @@ Open only trusted `.jasper` files. JasperReports loads them using Java deseriali
 ## License
 
 [GNU General Public License v3.0](LICENSE)
+
+## Author
+
+<a href="https://github.com/Ruslan-Shevyrev">
+	<img src="https://github.com/Ruslan-Shevyrev/ruslan-shevyrev/blob/main/logo/ruslan-shevyrev-logo-signature-transparent.svg" width="260" alt="Ruslan Shevyrev on GitHub">
+</a>
