@@ -10,7 +10,7 @@ To build the project, install JDK 8 or later and Maven. Run the application in a
 
 ```sh
 mvn clean package
-java -jar target/jasper-to-jrxml-1.0-SNAPSHOT-app.jar
+java -jar target/jasper-to-jrxml-1.0.0-app.jar
 ```
 
 ## Convert a report
